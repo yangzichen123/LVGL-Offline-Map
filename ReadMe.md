@@ -15,6 +15,12 @@
 
 `ui_map.c` 是地图页面接入示例，展示地图控件如何显示瓦片、承载路线轨迹和刷新导航状态。这个 Demo 的核心交互是：用户在地图上长按选点，点击确认后，系统以当前车辆位置为起点、选中位置为终点进行离线导航规划，并把规划结果绘制回地图。
 
+## 🎬 Demo Video
+
+<video src="docs/assets/demo-offline-map-navigation.mp4" controls muted playsinline width="100%"></video>
+
+[Download or open the demo video](docs/assets/demo-offline-map-navigation.mp4)
+
 ## ✨ Features
 
 - 🧱 支持 LVGL 8 和 LVGL 9
