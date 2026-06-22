@@ -1,0 +1,68 @@
+{
+    "format":  "EBNAV001",
+    "input":  "packages\\artinchip\\lvgl-ui\\aic_demo\\map_demo\\assets\\nav\\map-roads.osm.pbf",
+    "output":  "packages\\artinchip\\lvgl-ui\\aic_demo\\map_demo\\assets\\nav\\road_graph.bin",
+    "node_count":  298706,
+    "edge_count":  587036,
+    "road_feature_count":  21072,
+    "bounds":  {
+                   "min_lon":  113.6788629,
+                   "min_lat":  31.3779464,
+                   "max_lon":  116.1567956,
+                   "max_lat":  32.7086657
+               },
+    "node_record_size":  8,
+    "edge_record_size":  16,
+    "flags":  {
+                  "0x0001":  "oneway directed edge",
+                  "0x0002":  "bicycle allowed/designated edge",
+                  "0x0004":  "cycleway-tagged edge",
+                  "0x0008":  "bicycle forbidden edge"
+              },
+    "road_class":  {
+                       "motorway":  1,
+                       "motorway_link":  1,
+                       "trunk":  2,
+                       "trunk_link":  2,
+                       "primary":  3,
+                       "primary_link":  3,
+                       "secondary":  4,
+                       "secondary_link":  4,
+                       "tertiary":  5,
+                       "tertiary_link":  5,
+                       "unclassified":  6,
+                       "residential":  7,
+                       "service":  8,
+                       "living_street":  9,
+                       "cycleway":  10,
+                       "footway":  11,
+                       "path":  12,
+                       "track":  13,
+                       "pedestrian":  14,
+                       "construction":  15
+                   },
+    "road_class_counts":  {
+                              "1":  19599,
+                              "5":  75199,
+                              "4":  43939,
+                              "3":  24938,
+                              "7":  26311,
+                              "2":  17422,
+                              "9":  1764,
+                              "6":  315328,
+                              "14":  69,
+                              "0":  1460,
+                              "11":  20694,
+                              "12":  3172,
+                              "8":  24824,
+                              "15":  1634,
+                              "13":  6212,
+                              "10":  4471
+                          },
+    "flag_counts":  {
+                        "oneway":  33722,
+                        "bicycle_designated":  7685,
+                        "cycleway":  5937,
+                        "bicycle_forbidden":  2245
+                    }
+}
