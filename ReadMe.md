@@ -17,9 +17,7 @@
 
 ## 🎬 Demo Video
 
-<video src="docs/assets/demo-offline-map-navigation.mp4" controls muted playsinline width="100%"></video>
-
-[Download or open the demo video](docs/assets/demo-offline-map-navigation.mp4)
+[Watch the demo on Bilibili](https://www.bilibili.com/video/BV15B7K6pEPi/)
 
 ## ✨ Features
 
